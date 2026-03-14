@@ -1,0 +1,16 @@
+lconst scripts = {
+  StealaBrainrot: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/DeltaScriptV2/Free/refs/heads/main/IeakV2"))()',
+  AdoptMe: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/DeltaScriptV2/V.2/refs/heads/main/Adopt_Me"))()',
+  EscapeTsunamiForBrainrots: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/DeltaScriptV2/V2/refs/heads/main/EscapeTsunamiForBrainrots"))()'
+};
+
+function setScript(game, btn) {
+  document.getElementById("scriptBox").innerText = scripts[game];
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  btn.classList.add("active");
+}
+
+function copyScript() {
+  const text = document.getElementById("scriptBox").innerText;
+  navigator.clipboard.writeText(text).then(() => alert("✅ Script Copied!"));
+}

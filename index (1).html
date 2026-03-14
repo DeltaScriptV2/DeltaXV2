@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyScriptHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>MyScriptHub</h1>
+    <p class="subtitle">Roblox Script Hub</p>
+    <p class="users">👥 Active Users: 189</p>
+    <div class="tabs">
+      <button class="tab active" onclick="setScript('StealaBrainrot', this)">StealaBrainrot</button>
+      <button class="tab" onclick="setScript('AdoptMe', this)">Adopt Me</button>
+      <button class="tab" onclick="setScript('EscapeTsunamiForBrainrots', this)">Escape Tsunami For Brainrots</button>
+    </div>
+    <div class="script-box" id="scriptBox">
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/DeltaScriptV2/Free/refs/heads/main/IeakV2"))()
+    </div>
+    <div class="copy-btn-wrapper">
+      <button class="copy-btn" onclick="copyScript()">📋 Copy Script</button>
+    </div>
+    <div class="links">
+      <a href="https://youtube.com/@deltaxv2?si=x9UoP9DR6ECCkc2m" target="_blank">▶ YouTube</a>
+      <a href="https://discord.gg/RTXtajhFu" target="_blank">💬 Discord</a>
+    </div>
+    <p class="footer">© 2026 MyScriptHub</p>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
